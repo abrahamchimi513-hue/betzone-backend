@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html xmlns:th="http://www.thymeleaf.org" lang="fr">
+<!--
+  Fragments communs : utilisés par la page d'accueil Thymeleaf ET par les trois modèles d'emails.
+-->
+<head th:fragment="head(titre)">
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title th:text="${titre}">BetZone</title>
+</head>
+<body>
+
+<!-- En-tête commun (styles en ligne pour rester compatible avec les clients email) -->
+<div th:fragment="entete(sousTitre)"
+     style="background:#1B1B4B;color:#ffffff;padding:22px 28px;font-family:Arial,Helvetica,sans-serif;border-radius:10px 10px 0 0;">
+    <div style="font-size:24px;font-weight:bold;letter-spacing:1px;">Bet<span style="color:#F5B93B;">Zone</span></div>
+    <div style="font-size:13px;color:#C9CBF0;margin-top:4px;" th:text="${sousTitre}">Paris sportifs en crédits virtuels</div>
+</div>
+
+<!-- Pied de page commun -->
+<div th:fragment="pied"
+     style="background:#F5F6FF;color:#6B6E9E;padding:16px 28px;font-family:Arial,Helvetica,sans-serif;font-size:12px;border-radius:0 0 10px 10px;border-top:1px solid #D9DBF0;">
+    BetZone est une application pédagogique : tous les paris utilisent une monnaie virtuelle (crédits),
+    aucun argent réel n'est en jeu.
+</div>
+
+</body>
+</html>

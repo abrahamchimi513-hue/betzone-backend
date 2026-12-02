@@ -1,0 +1,21 @@
+<!DOCTYPE html>
+<html xmlns:th="http://www.thymeleaf.org" lang="fr">
+<head th:replace="~{fragments/layout :: head(${titre})}"></head>
+<body style="margin:0;background:#E9EAF6;padding:20px 0;">
+<div style="max-width:560px;margin:0 auto;background:#ffffff;border-radius:10px;font-family:Arial,Helvetica,sans-serif;color:#3B3D6B;">
+
+    <div th:replace="~{fragments/layout :: entete('Bienvenue dans la partie')}"></div>
+
+    <div style="padding:26px 28px;line-height:1.55;">
+        <h2 style="margin-top:0;color:#1B1B4B;" th:text="'Bonjour ' + ${prenom} + ' !'">Bonjour !</h2>
+        <p>Votre compte BetZone est prêt. Pour bien démarrer, nous avons crédité votre portefeuille d'un bonus de bienvenue :</p>
+        <p style="text-align:center;font-size:30px;font-weight:bold;color:#4B47A7;margin:22px 0;">
+            <span th:text="${bonus}">1000</span> crédits
+        </p>
+        <p>Parcourez les matchs à venir, choisissez une issue et placez votre premier pari. Bonne chance !</p>
+    </div>
+
+    <div th:replace="~{fragments/layout :: pied}"></div>
+</div>
+</body>
+</html>
